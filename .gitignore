@@ -1,0 +1,17 @@
+# Secrets & local config
+.env
+
+# Python
+__pycache__/
+*.py[oc]
+*.egg-info/
+.venv/
+
+# Local data
+qdrant_storage/
+uploads/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.cursor/
